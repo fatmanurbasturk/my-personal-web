@@ -1,0 +1,116 @@
+body{
+    background-color: rgb(237, 100, 150);
+}
+.box {
+    position: relative; /* İçindeki 'absolute' elemanlar için merkez olur */
+    width: 500px; 
+    height: auto;      /* 'auto' yerine sabit genişlik daha güvenlidir */
+    background-color: rgba(227, 235, 12, 0.85);
+    padding: 40px;
+    margin: auto;
+    text-align: center;
+    font-size: medium;
+    margin-bottom: 30px;
+    transition: all 0.5s ease-in-out;
+    border-radius: 20% 20% 20% 20%;
+}
+
+.ana-resim {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Senin yazdığın ama HTML'de eksik olan grup */
+.mini-resimler-grubu {
+    position: absolute;
+    top: 160px; /* Ana resmin üzerine biraz binecek şekilde ayarlandı */
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 15px;
+}
+
+/* Resimleri yuvarlak yapan asıl kod */
+.daire-resim {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; /* Tam yuvarlak yapar */
+    border: 3px solid white;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+
+.goals-box {
+    background-color: #aebc41; /* İstersen rengini biraz daha koyu yapabilirsin */
+    text-align: left; /* Listeler genelde soldan hizalı daha iyi durur */
+    margin-top: 50px;
+}
+
+.goals-box h2 {
+    text-align: center;
+    border-bottom: 2px solid lightblue;
+    padding-bottom: 10px;
+}
+
+.goals-box ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.goals-box li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+/* Şekillerin genel ayarları */
+.shape-bg div {
+    position: fixed;
+    z-index: -1; /* İçeriğin arkasında kalması için */
+    filter: blur(50px); /* Modern, yumuşak bir görünüm verir */
+    opacity: 0.5; /* Çok parlak olmaması için şeffaflık */
+}
+
+/* Sol Üstteki Büyük Daire */
+.circle-1 {
+    width: 300px;
+    height: 300px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 50%;
+    top: -50px;
+    left: -50px;
+}
+
+/* Sağ Alttaki Turuncu Daire */
+.circle-2 {
+    width: 250px;
+    height: 250px;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    border-radius: 50%;
+    bottom: 50px;
+    right: -30px;
+}
+
+/* Orta Sağdaki Eğik Kare */
+.square-1 {
+    width: 150px;
+    height: 150px;
+    background-color: darkcyan;
+    top: 40%;
+    right: 10%;
+    transform: rotate(45deg);
+    opacity: 0.2 !important;
+}
+.menu a {
+    text-decoration: none; /* Alt çizgiyi kaldırır */
+    color: #2c3e50;
+    font-weight: bold;
+    margin: 0 15px; /* Linkler arası boşluk */
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #75c3cd; /* Fareyle üzerine gelince renk değişimi */
+}
+
